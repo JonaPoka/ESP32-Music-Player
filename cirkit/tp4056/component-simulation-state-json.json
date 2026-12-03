@@ -1,0 +1,9 @@
+{
+  "runtimeStateVariables": [
+    { "id": "outputOn", "type": "boolean", "initialValue": "true", "isVisibleToUser": true, "label": "Output (protection OK)" },
+    { "id": "charging", "type": "boolean", "initialValue": "false", "isVisibleToUser": true, "label": "Red LED: charging" },
+    { "id": "charged", "type": "boolean", "initialValue": "false", "isVisibleToUser": true, "label": "Blue LED: charged" }
+  ],
+  "componentInputs": [],
+  "componentOutputs": []
+}

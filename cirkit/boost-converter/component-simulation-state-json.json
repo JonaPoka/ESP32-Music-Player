@@ -1,0 +1,8 @@
+{
+  "runtimeStateVariables": [
+    { "id": "running", "type": "boolean", "initialValue": "false", "isVisibleToUser": true, "label": "Boosting" },
+    { "id": "outputVolts", "type": "decimal", "initialValue": "0", "isVisibleToUser": true, "label": "Output", "units": "V" }
+  ],
+  "componentInputs": [],
+  "componentOutputs": []
+}

@@ -1,0 +1,15 @@
+{
+  "componentProperties": [
+    {
+      "version": 2,
+      "id": "outputVoltage",
+      "label": "Output voltage",
+      "description": "Regulated output, set by the module's trimmer. Turn the trimmer to 5.0 V before connecting the ESP32.",
+      "units": "V",
+      "type": "decimal",
+      "value": "5.0",
+      "displayFormat": "input",
+      "showOnComp": false
+    }
+  ]
+}

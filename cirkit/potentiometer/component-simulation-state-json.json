@@ -1,0 +1,17 @@
+{
+  "runtimeStateVariables": [
+    {
+      "id": "position",
+      "type": "decimal",
+      "initialValue": "50",
+      "min": "0",
+      "max": "100",
+      "isVisibleToUser": true,
+      "label": "Knob position",
+      "units": "%",
+      "userDisplayFormat": "range"
+    }
+  ],
+  "componentInputs": [],
+  "componentOutputs": []
+}

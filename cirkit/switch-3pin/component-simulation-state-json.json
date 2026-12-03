@@ -1,0 +1,13 @@
+{
+  "runtimeStateVariables": [
+    {
+      "id": "on",
+      "type": "boolean",
+      "initialValue": "true",
+      "isVisibleToUser": true,
+      "label": "Power"
+    }
+  ],
+  "componentInputs": [],
+  "componentOutputs": []
+}

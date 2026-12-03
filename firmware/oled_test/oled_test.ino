@@ -10,8 +10,8 @@ const int PIN_SDA = 8;
 const int PIN_SCL = 9;
 const uint8_t OLED_ADDR = 0x3C;
 
-// NONAME2 is the common 2.42" SSD1309 module; full-frame buffer, hardware I2C on our pins.
-U8G2_SSD1309_128X64_NONAME2_F_HW_I2C u8g2(U8G2_R0, U8X8_PIN_NONE, PIN_SCL, PIN_SDA);
+// NONAME0: plain 128-column SSD1309 (NONAME2 adds a 2-column offset that wraps on this panel).
+U8G2_SSD1309_128X64_NONAME0_F_HW_I2C u8g2(U8G2_R0, U8X8_PIN_NONE, PIN_SCL, PIN_SDA);
 
 void expect(const char *stage, const char *what) {
   Serial.printf("[%s] expect: %s\n", stage, what);
