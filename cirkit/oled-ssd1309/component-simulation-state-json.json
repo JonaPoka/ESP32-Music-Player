@@ -1,0 +1,9 @@
+{
+  "runtimeStateVariables": [
+    { "id": "screen", "type": "display", "width": 128, "height": 64 }
+  ],
+  "componentInputs": [],
+  "componentOutputs": [
+    { "id": "frame", "type": "event" }
+  ]
+}
